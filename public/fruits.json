@@ -1,0 +1,817 @@
+[
+  {
+    "id": "fruit001",
+    "name": "Apple",
+    "taste": "Sweet, crisp, and slightly tart",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/apple-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/apple-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/apple-1589869-1280.jpg",
+    "description": "Crisp and juicy, Bangladesh apples provide a refreshing taste and a boost of essential nutrients.",
+    "origin_in_bangladesh": "Chittagong Hill Tracts, Sylhet",
+    "vitamins": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin B6"
+    ],
+    "minerals": [
+      "Potassium",
+      "Calcium",
+      "Magnesium"
+    ],
+    "benefits": [
+      "Vitamin C strengthens the immune system",
+      "Potassium helps regulate blood pressure",
+      "Calcium supports bone health",
+      "Vitamin A improves vision"
+    ],
+    "allergic_reactions_or_restrictions": "Rarely causes allergies; consume in moderation if sensitive.",
+    "who_should_eat": "Ideal for everyone seeking a vitamin-rich, crunchy snack.",
+    "price": 200,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; helps satisfy sweet cravings without spikes."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie and fiber-rich, keeps you full longer."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Provides folate and vitamin C for fetal development."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, juicy, and easy to chew; packed with nutrients for growing kids."
+    },
+    "category": [
+      "diet",
+      "pregnancy",
+      "children"
+    ]
+  },
+  {
+    "id": "fruit002",
+    "name": "Pear",
+    "taste": "Sweet, soft, and juicy",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/pear-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/pear-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/pear-1589869-1280.jpg",
+    "description": "Bangladeshi pears are succulent and sweet, providing hydration and essential vitamins.",
+    "origin_in_bangladesh": "Sylhet and Rangamati",
+    "vitamins": [
+      "Vitamin C",
+      "Vitamin K",
+      "Vitamin B2"
+    ],
+    "minerals": [
+      "Potassium",
+      "Copper",
+      "Magnesium"
+    ],
+    "benefits": [
+      "Rich in fiber for digestive health",
+      "Potassium helps maintain heart function",
+      "Vitamin C boosts immunity",
+      "Vitamin K supports bone health"
+    ],
+    "allergic_reactions_or_restrictions": "May cause mild stomach upset in some individuals.",
+    "who_should_eat": "Great for anyone needing hydration and nutrients.",
+    "price": 180,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low glycemic index; helps regulate blood sugar."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, water-rich, keeps you full and refreshed."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Provides folate, fiber, and vitamin C for healthy pregnancy."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, easy to chew, and nutrient-packed for kids."
+    },
+    "category": [
+      "diet",
+      "pregnancy",
+      "children"
+    ]
+  },
+  {
+    "id": "fruit003",
+    "name": "Orange",
+    "taste": "Sweet, tangy, and refreshing",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/orange-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/orange-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/orange-1589869-1280.jpg",
+    "description": "Juicy and full of zest! Oranges from Bangladesh are a refreshing boost of energy with a tangy sweetness loved by all.",
+    "origin_in_bangladesh": "Sylhet, Rangamati, and Bandarban",
+    "vitamins": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin B6"
+    ],
+    "minerals": [
+      "Potassium",
+      "Calcium",
+      "Magnesium"
+    ],
+    "benefits": [
+      "Vitamin C strengthens the immune system",
+      "Potassium helps regulate blood pressure",
+      "Calcium supports bone health",
+      "Vitamin A improves vision"
+    ],
+    "allergic_reactions_or_restrictions": "May cause acidity in sensitive individuals.",
+    "who_should_eat": "Anyone needing a refreshing vitamin-rich fruit.",
+    "price": 180,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": false,
+      "benefit": "High sugar content; should be consumed in moderation by diabetes patients."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie and water-rich, keeps you hydrated and full."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Provides folate and vitamin C for fetal development and immunity."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft and juicy, easy for kids to eat and full of nutrients."
+    },
+    "category": [
+      "diet",
+      "pregnancy",
+      "children"
+    ]
+  },
+  {
+    "id": "fruit004",
+    "name": "Grapefruit",
+    "taste": "Slightly bitter, tangy, and refreshing",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/grapefruit-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/grapefruit-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/grapefruit-1589869-1280.jpg",
+    "description": "Bangladeshi grapefruit offers a tangy punch of flavor, packed with vitamin C and antioxidants.",
+    "origin_in_bangladesh": "Chittagong and Sylhet",
+    "vitamins": [
+      "Vitamin C",
+      "Vitamin A"
+    ],
+    "minerals": [
+      "Potassium",
+      "Calcium"
+    ],
+    "benefits": [
+      "Boosts immunity with vitamin C",
+      "Potassium supports heart health",
+      "Low-calorie for weight management",
+      "Antioxidants help reduce inflammation"
+    ],
+    "allergic_reactions_or_restrictions": "May interact with certain medications.",
+    "who_should_eat": "Ideal for anyone needing a tangy, vitamin-rich fruit.",
+    "price": 220,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; helps manage blood sugar levels."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low in calories and high in water content."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Vitamin C and antioxidants support mother and baby health."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Can be eaten in moderation; helps immunity."
+    },
+    "category": [
+      "diet",
+      "pregnancy",
+      "children"
+    ]
+  },
+  {
+    "id": "fruit005",
+    "name": "Strawberry",
+    "taste": "Sweet, slightly tart, and juicy",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/strawberry-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/strawberry-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/strawberry-1589869-1280.jpg",
+    "description": "Bangladeshi strawberries are soft, juicy, and packed with antioxidants for a sweet, healthy snack.",
+    "origin_in_bangladesh": "Bogura, Rajshahi, and Sylhet",
+    "vitamins": [
+      "Vitamin C",
+      "Vitamin K",
+      "Folate"
+    ],
+    "minerals": [
+      "Manganese",
+      "Potassium",
+      "Magnesium"
+    ],
+    "benefits": [
+      "Boosts immunity and skin health",
+      "Supports heart function with potassium",
+      "Antioxidants fight free radicals",
+      "Folate supports cell growth"
+    ],
+    "allergic_reactions_or_restrictions": "May cause mild allergic reactions in some people.",
+    "who_should_eat": "Great for kids, adults, and anyone who loves sweet, healthy snacks.",
+    "price": 300,
+    "available_quantity": "500 gm",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low glycemic index; suitable in moderation."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie and high in fiber."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in folate, vitamin C, and antioxidants."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, easy to eat, and nutritious."
+    },
+    "category": [
+      "diet",
+      "pregnancy",
+      "children"
+    ]
+  },
+  {
+    "id": "fruit006",
+    "name": "Blueberry",
+    "taste": "Sweet, slightly tart, and juicy",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/blueberry-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/blueberry-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/blueberry-1589869-1280.jpg",
+    "description": "Bangladeshi blueberries are antioxidant-rich berries that promote brain and heart health.",
+    "origin_in_bangladesh": "Sylhet and Chittagong",
+    "vitamins": [
+      "Vitamin C",
+      "Vitamin K"
+    ],
+    "minerals": [
+      "Manganese",
+      "Copper"
+    ],
+    "benefits": [
+      "Improves brain function",
+      "Supports heart health",
+      "Antioxidants protect against aging",
+      "Boosts immunity"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; generally safe for most people.",
+    "who_should_eat": "Great for adults, teens, and kids who enjoy berries.",
+    "price": 400,
+    "available_quantity": "250 gm",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low glycemic index; safe in moderation."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, nutrient-dense superfood."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Provides antioxidants and vitamin C."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, bite-sized, and nutritious for kids."
+    },
+    "category": [
+      "diet",
+      "pregnancy",
+      "children"
+    ]
+  },
+  
+  {
+    "id": "fruit007",
+    "name": "Blackberry",
+    "taste": "Sweet, slightly tart, and juicy",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/blackberry-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/blackberry-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/blackberry-1589869-1280.jpg",
+    "description": "Bangladeshi blackberries are rich in antioxidants, fiber, and vitamins, perfect for a healthy snack.",
+    "origin_in_bangladesh": "Sylhet and Bandarban",
+    "vitamins": ["Vitamin C", "Vitamin K"],
+    "minerals": ["Manganese", "Copper"],
+    "benefits": [
+      "Boosts immunity",
+      "Supports bone health",
+      "Improves digestion",
+      "Antioxidants fight aging"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; generally safe for most people.",
+    "who_should_eat": "Anyone seeking a nutrient-packed berry.",
+    "price": 350,
+    "available_quantity": "250 gm",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low sugar content; safe in moderation."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie and high in fiber."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in vitamin C and antioxidants."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft and juicy, easy for kids to eat."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit008",
+    "name": "Kiwi",
+    "taste": "Sweet, tangy, and juicy",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/kiwi-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/kiwi-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/kiwi-1589869-1280.jpg",
+    "description": "Bangladeshi kiwis are tangy and nutrient-rich, boosting immunity and aiding digestion.",
+    "origin_in_bangladesh": "Sylhet and Chittagong",
+    "vitamins": ["Vitamin C", "Vitamin K", "Vitamin E"],
+    "minerals": ["Potassium", "Magnesium"],
+    "benefits": [
+      "Boosts immunity",
+      "Supports heart health",
+      "Aids digestion",
+      "Rich in antioxidants"
+    ],
+    "allergic_reactions_or_restrictions": "May cause mild oral irritation in some people.",
+    "who_should_eat": "Great for anyone needing a vitamin-rich fruit.",
+    "price": 280,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; helps regulate blood sugar."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, high fiber, and water content."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Vitamin C and folate help fetal development."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, easy to eat, and nutritious."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit009",
+    "name": "Guava",
+    "taste": "Sweet, slightly tangy, and aromatic",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/guava-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/guava-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/guava-1589869-1280.jpg",
+    "description": "Bangladeshi guavas are packed with vitamin C, fiber, and antioxidants, excellent for overall health.",
+    "origin_in_bangladesh": "Jessore, Khulna, and Rajshahi",
+    "vitamins": ["Vitamin C", "Vitamin A", "Folate"],
+    "minerals": ["Potassium", "Magnesium", "Calcium"],
+    "benefits": [
+      "Strengthens immunity",
+      "Supports heart health",
+      "Improves digestion",
+      "Rich in antioxidants"
+    ],
+    "allergic_reactions_or_restrictions": "May cause mild stomach upset if overeaten.",
+    "who_should_eat": "Everyone looking for a healthy, vitamin-rich fruit.",
+    "price": 200,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low glycemic index; suitable in moderation."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "High in fiber, low-calorie, helps feel full."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Vitamin C and folate support fetal health."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, easy to chew, and nutrient-rich."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit010",
+    "name": "Plum",
+    "taste": "Sweet and slightly tart",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/plum-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/plum-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/plum-1589869-1280.jpg",
+    "description": "Bangladeshi plums are juicy and sweet with a hint of tartness, rich in vitamins and antioxidants.",
+    "origin_in_bangladesh": "Sylhet and Chittagong",
+    "vitamins": ["Vitamin C", "Vitamin K", "Vitamin A"],
+    "minerals": ["Potassium", "Magnesium"],
+    "benefits": [
+      "Boosts immunity",
+      "Supports bone health",
+      "Rich in antioxidants",
+      "Helps digestion"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; may cause mild digestive upset in some.",
+    "who_should_eat": "Great for anyone who loves juicy fruits.",
+    "price": 250,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; safe in moderation."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, high water content."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Vitamin C supports immunity and fetal health."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, sweet, and easy to eat."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  
+  {
+    "id": "fruit011",
+    "name": "Watermelon",
+    "taste": "Sweet, juicy, and refreshing",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/watermelon-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/watermelon-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/watermelon-1589869-1280.jpg",
+    "description": "Bangladeshi watermelons are hydrating and sweet, perfect for hot days and vitamin boost.",
+    "origin_in_bangladesh": "Jessore, Khulna, and Rangpur",
+    "vitamins": ["Vitamin C", "Vitamin A"],
+    "minerals": ["Potassium", "Magnesium"],
+    "benefits": [
+      "Hydrates the body",
+      "Supports heart health",
+      "Rich in antioxidants",
+      "Aids digestion"
+    ],
+    "allergic_reactions_or_restrictions": "Generally safe; excessive intake may cause mild digestive issues.",
+    "who_should_eat": "Anyone needing hydration and vitamins.",
+    "price": 60,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar content; safe in controlled portions."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, water-rich fruit for hydration."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Provides hydration and vitamins."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Sweet, soft, and easy to eat."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit012",
+    "name": "Papaya",
+    "taste": "Sweet, soft, and tropical",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/papaya-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/papaya-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/papaya-1589869-1280.jpg",
+    "description": "Bangladeshi papayas are soft, juicy, and rich in vitamins, aiding digestion and immunity.",
+    "origin_in_bangladesh": "Chittagong, Sylhet, and Khulna",
+    "vitamins": ["Vitamin C", "Vitamin A", "Folate"],
+    "minerals": ["Potassium", "Magnesium"],
+    "benefits": [
+      "Boosts immunity",
+      "Aids digestion",
+      "Supports eye health",
+      "Rich in antioxidants"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; may cause mild digestive upset if overeaten.",
+    "who_should_eat": "Anyone seeking a nutritious, sweet fruit.",
+    "price": 120,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; safe in controlled portions."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, high water content."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in folate and vitamins for fetal development."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft and easy to chew."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit013",
+    "name": "Peach",
+    "taste": "Sweet, juicy, and fragrant",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/peach-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/peach-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/peach-1589869-1280.jpg",
+    "description": "Bangladeshi peaches are juicy, aromatic, and full of vitamins and antioxidants.",
+    "origin_in_bangladesh": "Sylhet and Chittagong",
+    "vitamins": ["Vitamin C", "Vitamin A"],
+    "minerals": ["Potassium", "Magnesium"],
+    "benefits": [
+      "Boosts immunity",
+      "Supports skin health",
+      "Aids digestion",
+      "Rich in antioxidants"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; may cause mild allergy in sensitive individuals.",
+    "who_should_eat": "Great for anyone who loves sweet and juicy fruits.",
+    "price": 180,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; safe in controlled portions."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, hydrating fruit."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Provides vitamin C and antioxidants."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, sweet, and easy to eat."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit014",
+    "name": "Dragon Fruit",
+    "taste": "Mildly sweet and refreshing",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/dragonfruit-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/dragonfruit-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/dragonfruit-1589869-1280.jpg",
+    "description": "Bangladeshi dragon fruits are exotic, mildly sweet, and rich in vitamins and fiber.",
+    "origin_in_bangladesh": "Sylhet and Chittagong",
+    "vitamins": ["Vitamin C", "Vitamin B1", "Vitamin B2"],
+    "minerals": ["Magnesium", "Iron"],
+    "benefits": [
+      "Boosts immunity",
+      "Improves digestion",
+      "Supports skin health",
+      "Rich in antioxidants"
+    ],
+    "allergic_reactions_or_restrictions": "Generally safe; rare allergies reported.",
+    "who_should_eat": "Anyone looking for a low-calorie, exotic fruit.",
+    "price": 350,
+    "available_quantity": "500 gm",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low sugar; safe for diabetic consumption."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie and hydrating."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in vitamins and antioxidants."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, easy to eat, and visually appealing."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit015",
+    "name": "Cantaloupe",
+    "taste": "Sweet, juicy, and fragrant",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/cantaloupe-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/cantaloupe-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/cantaloupe-1589869-1280.jpg",
+    "description": "Bangladeshi cantaloupes are sweet, hydrating, and rich in vitamins A and C.",
+    "origin_in_bangladesh": "Jessore and Khulna",
+    "vitamins": ["Vitamin C", "Vitamin A"],
+    "minerals": ["Potassium", "Magnesium"],
+    "benefits": [
+      "Hydrates the body",
+      "Supports immunity",
+      "Aids digestion",
+      "Rich in antioxidants"
+    ],
+    "allergic_reactions_or_restrictions": "Generally safe; excessive intake may cause mild digestive upset.",
+    "who_should_eat": "Great for anyone seeking a refreshing fruit.",
+    "price": 150,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; safe in controlled portions."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, water-rich fruit."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in vitamin C and hydration."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, juicy, and easy to eat."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit016",
+    "name": "Lemon",
+    "taste": "Sour and tangy",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/lemon-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/lemon-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/lemon-1589869-1280.jpg",
+    "description": "Bangladeshi lemons are tangy, rich in vitamin C, and boost immunity.",
+    "origin_in_bangladesh": "Sylhet and Chittagong",
+    "vitamins": ["Vitamin C"],
+    "minerals": ["Potassium", "Calcium"],
+    "benefits": [
+      "Boosts immunity",
+      "Aids digestion",
+      "Supports skin health",
+      "Helps detoxification"
+    ],
+    "allergic_reactions_or_restrictions": "May cause acidity in sensitive individuals.",
+    "who_should_eat": "Anyone needing a vitamin C boost.",
+    "price": 80,
+    "available_quantity": "500 gm",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low sugar; safe for diabetic consumption."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, adds flavor without sugar."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in vitamin C."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Can be used in moderation, diluted in water."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit017",
+    "name": "Pomegranate",
+    "taste": "Sweet, slightly tangy, and juicy",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/pomegranate-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/pomegranate-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/pomegranate-1589869-1280.jpg",
+    "description": "Bangladeshi pomegranates are nutrient-rich, sweet, and packed with antioxidants.",
+    "origin_in_bangladesh": "Rajshahi and Jessore",
+    "vitamins": ["Vitamin C", "Vitamin K"],
+    "minerals": ["Potassium", "Magnesium", "Iron"],
+    "benefits": [
+      "Boosts immunity",
+      "Supports heart health",
+      "Rich in antioxidants",
+      "Aids digestion"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; generally safe for most people.",
+    "who_should_eat": "Anyone seeking a healthy and sweet fruit.",
+    "price": 250,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; safe in moderation."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, rich in fiber and antioxidants."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in vitamin C and antioxidants."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft, juicy, and nutrient-rich."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit018",
+    "name": "Raspberry",
+    "taste": "Sweet and slightly tart",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/raspberry-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/raspberry-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/raspberry-1589869-1280.jpg",
+    "description": "Bangladeshi raspberries are juicy, antioxidant-rich berries that support overall health.",
+    "origin_in_bangladesh": "Sylhet and Bandarban",
+    "vitamins": ["Vitamin C", "Vitamin K"],
+    "minerals": ["Manganese", "Copper"],
+    "benefits": [
+      "Boosts immunity",
+      "Supports bone health",
+      "Rich in antioxidants",
+      "Aids digestion"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; safe for most people.",
+    "who_should_eat": "Anyone looking for nutrient-rich berries.",
+    "price": 350,
+    "available_quantity": "250 gm",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Low sugar; suitable in moderation."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, high fiber."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in vitamin C and antioxidants."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft and easy to eat."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  },
+  {
+    "id": "fruit019",
+    "name": "Apricot",
+    "taste": "Sweet, slightly tangy, and soft",
+    "first_image": "https://i.ibb.co.com/DfsgqR3b/apricot-1589869-1280.jpg",
+    "second_image": "https://i.ibb.co.com/DfsgqR3b/apricot-1589869-1280.jpg",
+    "third_image": "https://i.ibb.co.com/DfsgqR3b/apricot-1589869-1280.jpg",
+    "description": "Bangladeshi apricots are soft, sweet, and rich in vitamins, antioxidants, and fiber.",
+    "origin_in_bangladesh": "Sylhet and Chittagong",
+    "vitamins": ["Vitamin A", "Vitamin C"],
+    "minerals": ["Potassium", "Calcium"],
+    "benefits": [
+      "Supports eye health",
+      "Boosts immunity",
+      "Aids digestion",
+      "Rich in antioxidants"
+    ],
+    "allergic_reactions_or_restrictions": "Rare; generally safe for most people.",
+    "who_should_eat": "Anyone seeking a sweet, vitamin-rich fruit.",
+    "price": 220,
+    "available_quantity": "1 kg",
+    "diabetes": {
+      "can_eat": true,
+      "benefit": "Moderate sugar; safe in controlled portions."
+    },
+    "diet": {
+      "good_for_diet": true,
+      "reason": "Low-calorie, high fiber."
+    },
+    "pregnancy": {
+      "safe": true,
+      "reason": "Rich in vitamin A and C for immunity."
+    },
+    "children": {
+      "safe": true,
+      "reason": "Soft and easy to eat."
+    },
+    "category": ["diet", "pregnancy", "children"]
+  }
+
+
+
+
+]
